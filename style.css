@@ -1,0 +1,24 @@
+
+*{box-sizing:border-box}body{margin:0;font-family:'Comic Sans MS','Chalkboard SE',Verdana,sans-serif;color:#4a2c1a;
+background:#fff4e0 radial-gradient(circle at 12px 12px,#f7c59f 4px,transparent 5px) 0 0/56px 56px,
+#fff4e0 radial-gradient(circle at 40px 40px,#a8d8b9 4px,transparent 5px) 0 0/56px 56px}
+header{padding:20px 5vw;display:flex;gap:16px;align-items:center}
+.logo{width:58px;height:58px}h1{margin:0;font-size:clamp(24px,5vw,40px);color:#c1440e}
+.kicker{letter-spacing:.22em;font-size:12px;text-transform:uppercase;color:#a06a42;font-weight:700}
+main{max-width:1150px;margin:auto;padding:10px 5vw 40px}
+.note{background:#fff;border:2px dashed #c1440e;border-radius:14px;padding:12px 16px}
+.grid{display:grid;grid-template-columns:380px 1fr;gap:18px;margin-top:18px}@media(max-width:880px){.grid{grid-template-columns:1fr}}
+.card{background:#fffdf8;border-radius:18px;padding:18px;box-shadow:0 3px 12px rgba(193,68,14,.15)}h2{margin-top:0;color:#c1440e}
+label{display:block;font-weight:700;font-size:14px;margin-top:11px}
+input,select,textarea{width:100%;padding:10px;margin-top:4px;border:2px solid #ecc9a8;border-radius:10px;font-family:inherit;font-size:15px}
+textarea{min-height:90px}
+button{background:#c1440e;color:#fff;border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;margin:12px 5px 0 0;font-family:inherit}
+button.alt{background:#fff;color:#c1440e;border:2px solid #c1440e}button.small{padding:4px 11px;margin:0 3px;font-size:13px}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #2e7d5b;outline-offset:2px}
+.err{color:#b42318;min-height:20px}.empty{color:#9a7b63;font-style:italic}
+.contact{border:2px solid #f3ddc4;border-radius:14px;padding:12px 14px;margin:10px 0;background:#fff}
+.contact.today{border-color:#2e7d5b;background:#eaf6ee}
+.badge{display:inline-block;background:#2e7d5b;color:#fff;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700}
+.badge.soon{background:#e08a00}.preview{background:#fff4e0;border-radius:12px;padding:12px;white-space:pre-wrap}
+.logitem{border-left:4px solid #e08a00;padding:8px 12px;margin:8px 0;background:#fff;border-radius:0 10px 10px 0;font-size:14px}
+footer{text-align:center;padding:20px;color:#a06a42}

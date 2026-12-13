@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#075 Birthday Wisher Simulator — Intermediate</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header><svg class="logo" viewBox="0 0 64 64" role="img" aria-label="Birthday wisher logo"><rect x="12" y="34" width="40" height="20" rx="3" fill="#f7c59f"/><rect x="12" y="34" width="40" height="7" fill="#c1440e"/><path d="M24 34v-8M32 34v-8M40 34v-8" stroke="#2e7d5b" stroke-width="3"/><circle cx="24" cy="21" r="4" fill="#e08a00"/><circle cx="32" cy="21" r="4" fill="#c1440e"/><circle cx="40" cy="21" r="4" fill="#2e7d5b"/></svg>
+<div><div class="kicker">#075 · Intermediate</div><h1>Birthday Wisher Simulator</h1><div>Never miss a birthday — rehearse the wish before the day.</div></div></header>
+<main>
+<p class="note"><strong>SIMULATOR:</strong> “Send” here only writes to the simulated send log on this page. <strong>No real message, SMS, email or WhatsApp is ever sent</strong> — copy the preview text and send it yourself in your own app.</p>
+<div class="grid">
+<section class="card"><h2 id="formTitle">Add contact</h2>
+<label for="name">Name</label><input id="name" placeholder="e.g. Ayesha">
+<label for="dob">Date of birth</label><input id="dob" type="date">
+<label for="relation">Relation</label>
+<select id="relation"><option>Friend</option><option>Family</option><option>Colleague</option><option>Other</option></select>
+<div class="err" id="error" role="alert"></div>
+<button id="addBtn">Add contact</button><button id="cancelEdit" class="alt" hidden>Cancel edit</button>
+<p><button id="sampleBtn" class="alt">Load sample contacts</button></p>
+<h2 style="margin-top:22px">Message template</h2>
+<label for="templateSel">Pick a template</label>
+<select id="templateSel">
+<option value="Happy Birthday, {name}! Wishing you a year full of health, laughter and everything you have been working for. Have a great day!">Warm &amp; classic</option>
+<option value="Hey {name}! Another year wiser — happy {age}th! Cake is on you, treat is on me. See you soon!">Playful</option>
+<option value="Dear {name}, warmest birthday wishes on turning {age}. May the year ahead bring you success and peace.">Formal</option>
+<option value="custom">Write my own…</option></select>
+<label for="templateText">Template text — use {name} and {age}</label>
+<textarea id="templateText"></textarea>
+</section>
+<section>
+<div class="card"><h2>Upcoming birthdays</h2><div id="list"><p class="empty">No contacts yet. Add one, or load the samples.</p></div></div>
+<div class="card" style="margin-top:18px"><h2>Simulated send log</h2>
+<p><button id="wishTodayBtn">Simulate wishes for today's birthdays</button>
+<button id="clearLog" class="alt">Clear log</button></p>
+<div id="log"><p class="empty">Nothing simulated yet.</p></div></div>
+</section></div></main>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>
